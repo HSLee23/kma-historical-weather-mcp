@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+
+# 인증키가 들어갈 수 있는 파일
+.env
+.env.*
+!.env.example
+claude_desktop_config.json
+
+.venv/
+venv/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
